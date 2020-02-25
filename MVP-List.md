@@ -7,4 +7,4 @@ uwucord, a Discord clone, is a social media application that allows users to cre
 
 ## 3. Live Chat
 
-## 4.Direct Messaging via private servers
+## 4. Direct Messaging via private servers
