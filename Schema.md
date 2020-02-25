@@ -67,11 +67,24 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign_key |
-| role | string | not null
 | server_id   | integer   | not null, foreign_key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 * user_id references users
 * server_id references servers
-* role, inclusion: { in: [:mod, :regular] }
+
+## private_messages
+
+## roles
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null
+| user_id     | integer   | not null, foreign_key |
+| server_id   | integer   | not null, foreign_key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* name, inclusion: { in: [:mod, :regular] }
