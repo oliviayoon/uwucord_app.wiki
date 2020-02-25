@@ -3,7 +3,7 @@ Welcome to the uwucord wiki!
 # uwucord Design Documents
 
 [uwucord Live](#)
-* [MVP List](#)
+* [MVP List](https://github.com/jigglycode/uwucord_app/wiki/MVP-List)
 * [Schema](#)
 * [Sample State](#)
 * [Frontend routes and components](#)
