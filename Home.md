@@ -9,4 +9,4 @@ Welcome to the uwucord wiki!
 * [Frontend routes and components](#)
 * [Backend routes](#)
 
-uwu
+🔥w 🔥
