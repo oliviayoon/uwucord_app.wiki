@@ -5,7 +5,7 @@ Welcome to the uwucord wiki!
 [uwucord Live](#)
 * [MVP List](https://github.com/jigglycode/uwucord_app/wiki/MVP-List)
 * [Schema](https://github.com/jigglycode/uwucord_app/wiki/Schema)
-* [Sample State](#)
+* [Sample State](https://github.com/jigglycode/uwucord_app/wiki/Sample-State)
 * [Frontend routes and components](#)
 * [Backend routes](#)
 
