@@ -40,6 +40,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
+| is_dm?      | boolean   | not null, default: false       |
 | server_id   | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -73,18 +74,3 @@
 
 * user_id references users
 * server_id references servers
-
-## private_messages
-
-## roles
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null
-| user_id     | integer   | not null, foreign_key |
-| server_id   | integer   | not null, foreign_key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-* name, inclusion: { in: [:mod, :regular] }
