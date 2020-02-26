@@ -74,3 +74,14 @@
 
 * user_id references users
 * server_id references servers
+
+## friends
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| friend_id1     | integer   | not null, foreign_key |
+| friend_id2   | integer   | not null, foreign_key |
+
+* friend_id1 references users
+* friend_id2 references users
