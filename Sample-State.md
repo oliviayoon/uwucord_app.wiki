@@ -63,7 +63,7 @@
       }
       2: {
         id: 2,
-        name: "omakases in SF",
+        name: "omakases",
         serverId: 5
       }
       3: {
