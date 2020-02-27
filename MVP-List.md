@@ -7,8 +7,8 @@ uwucord, a Discord clone, is a social media application that allows users to cre
 
 ## 3. Servers (1 day)
 
-## 2. Channels within servers (1 day)
+## 4. Channels within servers (1 day)
 
-## 3. Live Chat (3 days)
+## 5. Live Chat (3 days)
 
-## 4. Direct Messaging via private servers (2 days)
+## 6. Direct Messaging via private servers (2 days)
