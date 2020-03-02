@@ -15,7 +15,7 @@
 
 * index on [:username, :user_number], unique: true
 * index on email, unique: true
-* index on session_token
+* index on session_token, unique: true
 
 ## servers
 
