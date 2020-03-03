@@ -23,7 +23,6 @@
 ### `channels`
 * `POST /api/channels` - creates a channel
 * `GET /api/channels/:channel_id` - shows current channel's information
-* `GET /api/channels` - shows all channels within a server
 * `DELETE /api/channels/:channel_id` - delete an existing channel
 
 ### `messages`
