@@ -9,7 +9,7 @@ The following routes defined in App will render the main component along with an
    * ```Splash```
 * ```/login```
    * ```SessionForm``` (login form)
-*```/register```
+* ```/register```
    * ```SessionForm``` (signup form)
 * ```/channels/@me```
    * ```ServerMembershipsIndex```
