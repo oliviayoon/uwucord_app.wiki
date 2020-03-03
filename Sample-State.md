@@ -80,18 +80,35 @@
     serverUsers: {
       6: {
         id: 6,
-        server_id: 4,
-        user_id: 3
+        serverId: 4,
+        userId: 3
       }
       7: {
         id: 7,
-        server_id: 5,
-        user_id: 4
+        serverId: 5,
+        userId: 4
       }
       8: {
         id: 8,
-        server_id: 4,
-        user_id: 5
+        serverId: 4,
+        userId: 5
+      }
+    }
+    channelUsers: {
+      6: {
+        id: 6,
+        channelId: 4,
+        userId: 3
+      }
+      7: {
+        id: 7,
+        channelId: 5,
+        userId: 4
+      }
+      8: {
+        id: 8,
+        channelId: 4,
+        userId: 5
       }
     }
     friends: {
