@@ -27,6 +27,5 @@
 
 ### `messages`
 * `POST /api/messages` - creates a new message
-* `GET /api/messages` - shows all messages within a channel
 * `PATCH /api/messages/:message_id` - edit an existing message
 * `DELETE /api/messages/:message_id` - delete an existing message
