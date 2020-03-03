@@ -75,6 +75,19 @@
 * user_id references users
 * server_id references servers
 
+## channel_users
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign_key |
+| channel_id   | integer   | not null, foreign_key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* user_id references users
+* channel_id references channels
+
 ## friends
 
 | column name | data type | details               |
