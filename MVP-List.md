@@ -3,18 +3,18 @@ uwucord, a Discord clone, is a social media application that allows users to cre
 
 ## 1. Heroku (1 day)
 
-## 2. User authentication (2 days)
+## 2. User authentication (1.5 days)
 * Users can sign in, sign up, and sign out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (servers, channels, messages)
 * Users will be redirected to a dashboard on signup/login
 
-## 3. Servers (1 day)
+## 3. Servers (2.5 day)
 * Users can create/delete servers
 * Users can join/leave servers
 * Users can search for servers
 
-## 4. Channels within servers (1 day)
+## 4. Channels within servers (2 day)
 * Users can create/delete channels
 
 ## 5. Live Chat (3 days)
