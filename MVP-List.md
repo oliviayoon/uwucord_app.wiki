@@ -9,12 +9,12 @@ uwucord, a Discord clone, is a social media application that allows users to cre
 * Users can't use certain features without logging in (servers, channels, messages)
 * Users will be redirected to a dashboard on signup/login
 
-## 3. Servers (2.5 day)
+## 3. Servers (2.5 days)
 * Users can create/delete servers
 * Users can join/leave servers
 * Users can search for servers
 
-## 4. Channels within servers (2 day)
+## 4. Channels within servers (2 days)
 * Users can create/delete channels
 
 ## 5. Live Chat (3 days)
