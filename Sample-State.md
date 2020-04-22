@@ -125,13 +125,12 @@
     }
   }
   errors: {
-    signup: ["Username cannot be blank", "Email cannot be blank", "Password length is too short (minimum 6)"]
-    session: ["Incorrect Email and/or Password"],
-    channel: ["Channel name cannot be blank", "Channel name has already been taken"],
-    server: ["Server name cannot be blank"]
+    sessionErrors: ["Username cannot be blank", "Email cannot be blank", "Password length is too short (minimum 6)"]
+    channelErrors: ["Channel name cannot be blank", "Channel name has already been taken"],
+    serverErrors: ["Server name cannot be blank"]
   }
   ui: {
-    loading: true/false 
+    modal: "login"
   }
   session: {
     currentUserId: 1
